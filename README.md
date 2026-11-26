@@ -7,9 +7,9 @@
 ## النشر التلقائي على GitHub Pages
 
 المشروع مضبوط للعمل على المسار:
-`https://wowstoresms-rgb.github.io/gesour/`
+`https://wowstoresms-rgb.github.io/JOSOUR/`
 
-1. تأكد أن مستودع GitHub اسمه `gesour` وفرعه الرئيسي `main`.
+1. تأكد أن مستودع GitHub اسمه `JOSOUR` وفرعه الرئيسي `main`.
 2. من إعدادات المستودع على GitHub: **Settings -> Pages -> Source** اختر **GitHub Actions**.
 3. عند كل `push` على فرع `main` يعمل ملف `.github/workflows/deploy.yml` تلقائياً لبناء مجلد `dist` ونشره على GitHub Pages.
 
@@ -25,3 +25,23 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## فحص المشروع قبل النشر
+
+```bash
+npm run lint
+npm run build
+```
+
+يُنشئ `npm run build` مجلد `dist` ويُنشئ داخله أرشيف `josour-github-pages.zip` تلقائياً، وهو الأرشيف الذي تستخدمه خاصية الرفع إلى Google Drive. لا يحتاج الأرشيف إلى أن يكون موجوداً داخل المستودع نفسه.
+
+## GitHub Pages
+
+المسار الأساسي مضبوط على `/JOSOUR/`، لذلك يجب أن يكون اسم المستودع مطابقاً تماماً لـ `JOSOUR`.
+
+رابط النشر المستهدف:
+`https://wowstoresms-rgb.github.io/JOSOUR/`
+
+## البيانات والتكاملات
+
+المشروع Frontend ثابت، ويجلب البيانات الحية من مصادر خارجية عامة عند توفرها، مع الاحتفاظ ببيانات افتراضية مدمجة عند تعذر الوصول. تكامل Google Drive يعتمد على تسجيل الدخول عبر Google ومنح صلاحية `drive.file`. لا تضع أسراراً حقيقية في ملفات الواجهة الأمامية.

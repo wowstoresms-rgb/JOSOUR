@@ -112,7 +112,7 @@ async function uploadMultipartFileToDrive(
 }
 
 export async function listBundleProjectFiles(): Promise<string[]> {
-  const res = await fetch('./gesour-github-pages.zip');
+  const res = await fetch('./josour-github-pages.zip');
   if (!res.ok) {
     throw new Error('تعذر تحميل حزمة ملفات المشروع للرفع');
   }
@@ -133,7 +133,7 @@ export async function uploadProjectToGoogleDriveFolder(opts: {
   const {accessToken, folderName, includeZipArchive, onProgress, signal} = opts;
   const cleanFolderName = folderName.trim() || 'Josour-Website-Project';
 
-  const archiveRes = await fetch('./gesour-github-pages.zip', {signal});
+  const archiveRes = await fetch('./josour-github-pages.zip', {signal});
   if (!archiveRes.ok) {
     throw new Error('تعذر قراءة أرشيف ملفات المشروع');
   }
@@ -211,11 +211,11 @@ export async function uploadProjectToGoogleDriveFolder(opts: {
     onProgress?.({
       uploaded: uploadedCount,
       total: totalUploads,
-      currentPath: 'gesour-github-pages.zip',
+      currentPath: 'josour-github-pages.zip',
     });
     await uploadMultipartFileToDrive(
       accessToken,
-      'gesour-github-pages.zip',
+      'josour-github-pages.zip',
       rootFolder.id,
       'application/zip',
       archiveBytes,
@@ -224,7 +224,7 @@ export async function uploadProjectToGoogleDriveFolder(opts: {
     onProgress?.({
       uploaded: uploadedCount,
       total: totalUploads,
-      currentPath: 'gesour-github-pages.zip',
+      currentPath: 'josour-github-pages.zip',
     });
   }
 

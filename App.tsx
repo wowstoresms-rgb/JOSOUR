@@ -341,8 +341,8 @@ export default function App() {
             </button>
             {typeof window !== 'undefined' && !window.location.hostname.endsWith('github.io') && (
               <a
-                href="./gesour-github-pages.zip"
-                download="gesour-github-pages.zip"
+                href="./josour-github-pages.zip"
+                download="josour-github-pages.zip"
                 className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#E0B347] hover:bg-[#f2ce74] text-[#0E2E24] font-display font-extrabold text-xs transition-colors whitespace-nowrap shadow-sm"
               >
                 <Download className="w-4 h-4" />

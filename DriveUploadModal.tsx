@@ -302,7 +302,7 @@ export const DriveUploadModal: React.FC<DriveUploadModalProps> = ({open, onClose
                     onChange={(e) => setIncludeZipArchive(e.target.checked)}
                     className="rounded border-[#134435] accent-[#134435]"
                   />
-                  <span>تضمين النسخة المضغوطة (gesour-github-pages.zip) داخل المجلد أيضاً</span>
+                  <span>تضمين النسخة المضغوطة (josour-github-pages.zip) داخل المجلد أيضاً</span>
                 </label>
 
                 <div className="rounded-xl bg-[#EAF1EA]/70 border border-[#D4DDD2] p-3 text-xs font-body text-[#354E44] space-y-1">
